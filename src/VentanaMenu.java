@@ -9,6 +9,7 @@ import java.util.Objects;
 
 public class VentanaMenu extends JFrame {
 
+
     public VentanaMenu(){
         super("Menu - Casino Black Cat");
 
@@ -54,13 +55,19 @@ public class VentanaMenu extends JFrame {
         panelIzquierdo.add(btnHistorial);
         panelIzquierdo.add(btnSalir);
 
-    }
-    public static void main(String[] args) {
 
-        SwingUtilities.invokeLater(() -> {
-            VentanaMenu ventana = new VentanaMenu();
-            ventana.setVisible(true);
-        });
+        btnSalir.addActionListener(e -> VolverLogin());
+
+    }
+
+    public void mostrarVentana() {
+        setVisible(true);
+    }
+
+    public void VolverLogin(){
+
+        new VentanaLogin().mostrarVentana();
+        dispose();
 
     }
 }

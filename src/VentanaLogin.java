@@ -17,6 +17,7 @@ public class VentanaLogin extends JFrame {
         USUARIOS.add(new Usuario("admin", "1234", "Administrador"));
         USUARIOS.add(new Usuario("Juakamayo", "abcd", "Joaquin Pizarro"));
         USUARIOS.add(new Usuario("FTgrimm", "pass", "Fernando Torres"));
+        USUARIOS.add(new Usuario("Gonzax", "123", "Gonzalo Fuentes"));
 
         setSize(400, 200);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
