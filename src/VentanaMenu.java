@@ -43,20 +43,19 @@ public class VentanaMenu extends JFrame {
         getContentPane().add(panelIzquierdo,BorderLayout.WEST);
         getContentPane().add(panelCentral,BorderLayout.CENTER);
 
-        JButton btnInicio = new JButton("Inicio");
         JButton btnJugar = new JButton("Jugar");
         JButton btnHistorial = new JButton("Historial");
         JButton btnSalir = new JButton("Salir");
 
         panelCentral.add(Texto);
         panelSuperior.add(Titulos);
-        panelIzquierdo.add(btnInicio);
+
         panelIzquierdo.add(btnJugar);
         panelIzquierdo.add(btnHistorial);
         panelIzquierdo.add(btnSalir);
 
+        btnJugar.addActionListener(e -> iniciarRuleta());
 
-        btnSalir.addActionListener(e -> VolverLogin());
 
     }
 
@@ -69,5 +68,10 @@ public class VentanaMenu extends JFrame {
         new VentanaLogin().mostrarVentana();
         dispose();
 
+    }
+
+    public void iniciarRuleta(){
+        new RuletaGrafica().setVisible(true);
+        dispose();
     }
 }
