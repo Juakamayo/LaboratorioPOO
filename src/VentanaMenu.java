@@ -9,10 +9,22 @@ public class VentanaMenu extends JFrame {
     public VentanaMenu(){
         super("Menu - Casino Black Cat");
 
-        setSize(400, 200);
+        setSize(800, 500);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLayout(new GridLayout(3, 2, 10, 10));
         setLocationRelativeTo(null);
+
+        JButton btnInicio = new JButton("Inicio");
+        JButton btnJugar = new JButton("Jugar");
+        JButton btnHistorial = new JButton("Historial");
+        JButton btnSalir = new JButton("Salir");
+
+        add(btnInicio);
+        add(btnJugar);
+        add(btnJugar);
+        add(btnHistorial);
+        add(btnSalir);
+
     }
     public static void main(String[] args) {
 
