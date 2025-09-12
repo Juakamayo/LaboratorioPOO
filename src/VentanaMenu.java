@@ -12,7 +12,7 @@ public class VentanaMenu extends JFrame {
     public VentanaMenu(){
         super("Menu - Casino Black Cat");
 
-        setSize(800, 500);
+        setSize(700, 400);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLayout(new BorderLayout());
         setLocationRelativeTo(null);
@@ -38,7 +38,6 @@ public class VentanaMenu extends JFrame {
         Titulos.setFont(fuenteGrande);
         Texto.setFont(fuenteMediana);
 
-
         getContentPane().add(panelSuperior, BorderLayout.NORTH);
         getContentPane().add(panelIzquierdo,BorderLayout.WEST);
         getContentPane().add(panelCentral,BorderLayout.CENTER);
@@ -48,17 +47,12 @@ public class VentanaMenu extends JFrame {
         JButton btnHistorial = new JButton("Historial");
         JButton btnSalir = new JButton("Salir");
 
-
-
         panelCentral.add(Texto);
         panelSuperior.add(Titulos);
         panelIzquierdo.add(btnInicio);
         panelIzquierdo.add(btnJugar);
         panelIzquierdo.add(btnHistorial);
         panelIzquierdo.add(btnSalir);
-//        getContentPane().add(Texto);
-
-
 
     }
     public static void main(String[] args) {

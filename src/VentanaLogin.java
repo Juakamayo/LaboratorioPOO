@@ -49,9 +49,8 @@ public class VentanaLogin extends JFrame {
 
         if (!nombre.isEmpty()) {
             JOptionPane.showMessageDialog(this, "Bienvenido " + nombre + "!", "Login Exitoso", JOptionPane.INFORMATION_MESSAGE);
+            new VentanaMenu().setVisible(true);
             dispose();
-
-            new VentanaLogin().setVisible(true);
 
         } else {
             JOptionPane.showMessageDialog(this, "Usuario o clave incorrectos", "Error", JOptionPane.ERROR_MESSAGE);
