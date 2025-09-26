@@ -1,11 +1,5 @@
-import org.w3c.dom.Text;
-
 import javax.swing.*;
-import javax.swing.text.JTextComponent;
 import java.awt.*;
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Objects;
 
 public class VentanaMenu extends JFrame {
 
@@ -71,7 +65,7 @@ public class VentanaMenu extends JFrame {
     }
 
     public void iniciarRuleta(){
-        new RuletaGrafica().setVisible(true);
+        new VentanaRuleta().setVisible(true);
         dispose();
     }
 }
